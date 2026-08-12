@@ -96,3 +96,22 @@ GET /api/accounts/1/transactions?type=DEPOSIT&page=0&size=5&sort=amount,desc
 ## Money Transfer
 
 The transfer feature allows money to be transferred between accounts, including accounts belonging to different customers.
+
+## What I Learned
+
+- Building REST APIs with Spring Boot
+- Controller → Service → Repository architecture
+- Dependency Injection
+- DTOs
+- JPA and Hibernate
+- Entity relationships
+- Spring Data JPA repositories
+- @Transactional
+- Validation
+- Custom exceptions
+- Global exception handling
+- Pagination
+- Sorting
+- Filtering
+- MySQL integration
+- Testing APIs using Postman
