@@ -115,3 +115,9 @@ The transfer feature allows money to be transferred between accounts, including 
 - Filtering
 - MySQL integration
 - Testing APIs using Postman
+
+## Configuration
+
+Set these environment variables before running (never write them into the code):
+
+- `DB_PASSWORD`: your MySQL password
